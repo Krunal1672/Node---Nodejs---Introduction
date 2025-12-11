@@ -1,0 +1,12 @@
+* What is Node.js?
+Node.js is a JavaScript runtime that allows you to run JavaScript outside the browser — mainly used to build:
+Backend servers
+APIs
+Real-time apps (chat, notifications)
+Command-line tools
+
+* Why use Node.js?
+Fast (uses Google V8 Engine)
+Uses JavaScript everywhere
+Easy to learn
+Huge package library (npm)
